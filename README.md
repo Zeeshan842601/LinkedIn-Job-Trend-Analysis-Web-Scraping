@@ -36,7 +36,6 @@ LinkedIn Job Trend Analysis is a Streamlit-based web application that simulates 
    ```
    streamlit run app.py
    ```
-
 ## Usage
 - Adjust filters on the sidebar to refine job search simulations.
 - Click on "Start Scraping" to generate and analyze job data.
